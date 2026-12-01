@@ -1,8 +1,8 @@
 # QUADmapper Release Notes
 
-## macOS version (in preparation)
+## macOS version of 1.0.0
 
-Not released yet: the disk image is built, signed and notarised by Apple, but which release it joins is not decided.
+Published on 2026-11-30 as `QUADmapper-1.0.0-macOS-arm64.dmg` on the 1.0.0 release. The disk image is signed and notarised by Apple. It was built from the branch `feat/macos-port`, which is not in the `v1.0.0` tag.
 
 - QUADmapper runs on Macs with Apple Silicon, on macOS 13 or later. It comes as a disk image: open it and drag QUADmapper to Applications.
 - Everything in 1.0.0 below is there, except the AI features, webcam sources and HAP R clips.

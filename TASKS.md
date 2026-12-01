@@ -453,7 +453,7 @@ novelty is a hypothesis until **🚩 QM-061** (real-device test) passes.
 - **Open:** TD-45. Packaging, TIFF and GPU decoding followed in QM-129.
 
 #### QM-129: macOS packaging, TIFF and GPU decoding (ADR-062 §9)
-- **Status:** DONE on the Mac, notarised on 2026-11-26 — **Completed:** 2026-11-26. Same branch, `feat/macos-port` (pushed, not merged).
+- **Status:** DONE on the Mac, notarised on 2026-11-26, published on the 1.0.0 release on 2026-11-30 — **Completed:** 2026-11-26. Same branch, `feat/macos-port` (pushed, not merged).
 - **Effort:** M · **Depends On:** QM-128 · **Why:** the owner asked for the Mac release to be made ready.
 - **Delivered:**
   - The app and its libraries are built for macOS 13 and later (overlay triplet `cmake/triplets/arm64-osx.cmake`).

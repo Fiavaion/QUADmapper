@@ -1,6 +1,6 @@
 # QUADmapper
 
-QUADmapper is a projection mapping application for Windows. It warps images, video and generated patterns onto physical surfaces, so a projector's picture lines up with a wall, a screen or a stage set.
+QUADmapper is a projection mapping application for Windows and macOS. It warps images, video and generated patterns onto physical surfaces, so a projector's picture lines up with a wall, a screen or a stage set.
 
 It is made for live-event technicians, VJs, installation artists and projection designers who need to line up a projector quickly and keep the show running.
 
@@ -18,13 +18,15 @@ It is made for live-event technicians, VJs, installation artists and projection 
 
 ## System requirements
 
-- Windows 10 or 11, 64-bit.
-- A graphics card with OpenGL 3.3 or later.
-- For the AI features: an NVIDIA graphics card for speed. Without one, the AI features run on the CPU and are much slower.
+- Windows 10 or 11, 64-bit, with a graphics card that has OpenGL 3.3 or later.
+- Or a Mac with Apple Silicon on macOS 13 or later. There is no build for Intel Macs.
+- For the AI features (Windows only): an NVIDIA graphics card for speed. Without one, the AI features run on the CPU and are much slower.
 
 ## Download
 
 The Windows installer, `QUADmapper-Setup-<version>.exe`, is on the [Releases](https://github.com/Fiavaion/QUADmapper/releases) page. The installer is not code-signed yet, so Windows may show "Windows protected your PC" when you run it: click **More info**, then **Run anyway**.
+
+The Mac disk image, `QUADmapper-<version>-macOS-arm64.dmg`, is on the same page: open it and drag QUADmapper to Applications. It is signed and notarised by Apple. On a Mac the keys are `Cmd` where this page says `Ctrl` and `Option` where it says `Alt`; the AI features, camera input and HAP R clips are not on the Mac yet.
 
 ## Getting started
 
