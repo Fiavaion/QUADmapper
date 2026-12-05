@@ -1,6 +1,6 @@
 # QUADmapper
 
-QUADmapper is a projection mapping application for Windows. It warps images, video and generated patterns onto physical surfaces, so a projector's picture lines up with a wall, a screen or a stage set.
+QUADmapper is a projection mapping application for Windows and Mac. It warps images, video and generated patterns onto physical surfaces, so a projector's picture lines up with a wall, a screen or a stage set.
 
 It is made for live-event technicians, VJs, installation artists and projection designers who need to line up a projector quickly and keep the show running.
 
@@ -18,13 +18,18 @@ It is made for live-event technicians, VJs, installation artists and projection 
 
 ## System requirements
 
-- Windows 10 or 11, 64-bit.
+- Windows 10 or 11, 64-bit, or a Mac with Apple Silicon on macOS 13 or later.
 - A graphics card with OpenGL 3.3 or later. Every built-in pattern (solid colour, gradient, checkerboard, grid, noise, plasma and the test patterns) needs OpenGL 4.3; images and video do not.
 - For the AI features: an NVIDIA graphics card for speed. Without one, the AI features run on the CPU and are much slower.
 
 ## Download
 
-The Windows installer, `QUADmapper-Setup-<version>.exe`, is on the [Releases](https://github.com/Fiavaion/QUADmapper/releases) page. The installer is not code-signed yet, so Windows may show "Windows protected your PC" when you run it: click **More info**, then **Run anyway**.
+Both downloads are on the [Releases](https://github.com/Fiavaion/QUADmapper/releases) page.
+
+- **Windows:** the installer, `QUADmapper-Setup-<version>.exe`. It is not code-signed yet, so Windows may show "Windows protected your PC" when you run it: click **More info**, then **Run anyway**.
+- **Mac:** the disk image, `QUADmapper-<version>-macOS-arm64.dmg`, for Apple Silicon on macOS 13 or later. There is no build for Intel Macs. Open it and drag QUADmapper to Applications. The disk image is signed and notarised by Apple. AI Assist, camera input and HAP R clips are not on the Mac yet.
+
+The Mac version is built from the [`feat/macos-port`](https://github.com/Fiavaion/QUADmapper/tree/feat/macos-port) branch until that branch is merged here.
 
 ## Getting started
 
