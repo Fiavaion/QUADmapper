@@ -73,3 +73,6 @@ CMakeUserPresets.json
 notes/claude-memory/
 /000_SwitchMA.md
 /REVIEW/
+
+# Environment files, OS files, logs and build output (repository audit, 5 December 2026)
+.venv/
